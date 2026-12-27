@@ -9,6 +9,20 @@ classes: wide
 <div class="project-grid">
 
 <div class="project-card">
+<h3>AutoMedic: Car-Help Chatbot for Canadian Drivers</h3>
+<div class="project-tags">
+<span class="tech-tag">Multi-Agent</span>
+<span class="tech-tag">LangGraph</span>
+<span class="tech-tag">MCP</span>
+<span class="tech-tag">React</span>
+<span class="tech-tag">Three.js</span>
+</div>
+<p>Multi-agent chatbot where drivers describe a car problem in their own words. It explains likely causes, shows the parts involved in 3D, looks up Canadian recalls, and finds nearby repair shops. Part prices and shop bookings are simulated for the demo.</p>
+<a href="https://mortezagolzan.github.io/AutoMedic/" class="project-link">Live Demo →</a>
+<a href="https://github.com/mortezagolzan/AutoMedic" class="project-link">View on GitHub →</a>
+</div>
+
+<div class="project-card">
 <h3>Multi-Tenant Agentic RAG Chatbot</h3>
 <div class="project-tags">
 <span class="tech-tag">LangChain</span>
